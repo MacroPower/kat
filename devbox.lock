@@ -405,51 +405,41 @@
         }
       }
     },
-    "vhs@0.11.0": {
-      "last_modified": "2026-06-27T07:37:20Z",
-      "resolved": "github:NixOS/nixpkgs/3d46470bb3030020f7e1361f33514854f5bfa86d#vhs",
+    "vhs@2.0.0": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#vhs",
       "source": "devbox-search",
-      "version": "0.11.0",
+      "version": "2.0.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1z4j3rvyvgscgxkx2w070f20m3ab7z2n-vhs-0.11.0",
+              "path": "/nix/store/zkfrapiw2hz24pbgcwymwb4jjwh7cfp3-vhs-2.0.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/1z4j3rvyvgscgxkx2w070f20m3ab7z2n-vhs-0.11.0"
+          "store_path": "/nix/store/zkfrapiw2hz24pbgcwymwb4jjwh7cfp3-vhs-2.0.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/cmr38449wri54mnkb02kjyr5ac9klzmn-vhs-0.11.0",
+              "path": "/nix/store/116jpkia5wy5vw3ck82cbkm56d26lfyg-vhs-2.0.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/cmr38449wri54mnkb02kjyr5ac9klzmn-vhs-0.11.0"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/an6gvfh62d5w98kzjr9xf36xsl57mzbr-vhs-0.11.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/an6gvfh62d5w98kzjr9xf36xsl57mzbr-vhs-0.11.0"
+          "store_path": "/nix/store/116jpkia5wy5vw3ck82cbkm56d26lfyg-vhs-2.0.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/8cxlcccdx7z272wxwckah54s7rb6ly04-vhs-0.11.0",
+              "path": "/nix/store/dz0vdfkn0h2yca4razhnq4sdh1cz804q-vhs-2.0.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/8cxlcccdx7z272wxwckah54s7rb6ly04-vhs-0.11.0"
+          "store_path": "/nix/store/dz0vdfkn0h2yca4razhnq4sdh1cz804q-vhs-2.0.0"
         }
       }
     }
