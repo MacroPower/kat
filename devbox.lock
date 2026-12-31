@@ -357,51 +357,41 @@
         }
       }
     },
-    "prettier@3.8.3": {
-      "last_modified": "2026-06-11T01:27:03Z",
-      "resolved": "github:NixOS/nixpkgs/b503dde361500433ca25a32e8f4d218bf58fb659#prettier",
+    "prettier@3.10.3": {
+      "last_modified": "2026-12-29T14:48:51Z",
+      "resolved": "github:NixOS/nixpkgs/6c59ec34264d197018d9025e28ee7dbfca99c74b#prettier",
       "source": "devbox-search",
-      "version": "3.8.3",
+      "version": "3.10.3",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/qalhdqg90rvdwfcn42yavlvfz3ar5hp0-prettier-3.8.3",
+              "path": "/nix/store/nxfg3f606gj2rnbr9yhpjwnfqxkv6wg8-prettier-3.10.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/qalhdqg90rvdwfcn42yavlvfz3ar5hp0-prettier-3.8.3"
+          "store_path": "/nix/store/nxfg3f606gj2rnbr9yhpjwnfqxkv6wg8-prettier-3.10.3"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/5z0qkvlld8ljkccs8hbw6712v787narj-prettier-3.8.3",
+              "path": "/nix/store/5jyq2vvas4rpa6xk48n1v84pqrj0qgji-prettier-3.10.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/5z0qkvlld8ljkccs8hbw6712v787narj-prettier-3.8.3"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/q8bk4grqjx88402k328w5xj72w0zqc6v-prettier-3.8.3",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/q8bk4grqjx88402k328w5xj72w0zqc6v-prettier-3.8.3"
+          "store_path": "/nix/store/5jyq2vvas4rpa6xk48n1v84pqrj0qgji-prettier-3.10.3"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/6arrlpnjszmazqzgx50wl4nm5m8vlcq2-prettier-3.8.3",
+              "path": "/nix/store/d4axpv28s13pn7pzs626ax9vcijz7drq-prettier-3.10.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/6arrlpnjszmazqzgx50wl4nm5m8vlcq2-prettier-3.8.3"
+          "store_path": "/nix/store/d4axpv28s13pn7pzs626ax9vcijz7drq-prettier-3.10.3"
         }
       }
     },
